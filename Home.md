@@ -8,6 +8,8 @@
 
 Welcome to the ide2 wiki!
 
-`code`
-`ccoodd e`
+`
+code
+    ccoodd e
+`
 
